@@ -1,0 +1,74 @@
+﻿名称,方法,实验行,给定组数,命中,触限,节点或步,秒,另列说明
+eightstep142a,eightstep,,12,0,0,2929661181,24.39968,
+,block_compare,,265,8697,,,,与基准核对
+blockF,block_bench,0,12,0,,147877791,0.842561,"[0.845476, 0.839706, 0.842561]"
+blockF,block_bench,1,12,0,,117503773,0.448847,"[0.451798, 0.448847, 0.448452]"
+blockG,block_bench,0,12,0,,764085440,5.312026,"[5.298761, 5.312026, 5.349754]"
+blockG,block_bench,1,12,0,,508057441,2.537863,"[2.550476, 2.52065, 2.537863]"
+block142a,block,,12,0,0,1851197566,10.59946,
+,trio_compare,,271,5722,,,,与基准核对
+trio142a,trio,,12,0,0,1714614437,6.66067,
+trio142b,trio,,12,0,0,1721406519,6.93176,
+triofree142a,trio,,348,0,0,5555320876,10.58864,
+trio142c,trio,,768,0,132,3888149454,16.13942,
+trio142c2,trio,,132,0,12,17638488020,85.64782,
+trio142c3,trio,,12,0,0,4496576664,17.76948,
+eqgate142a,dense_stream,,495,0,0,16343091,3.3366,
+eqgate142b,dense_stream,,792,0,0,27887966,4.156,
+eqsplit142a,dense_stream,,1,1,0,1104,0.0063,
+eqsplit142b,dense_stream,,64,255,0,136768,0.0454,
+eqsplit142c,dense_stream,,64,349,0,224237,0.0523,
+eqsplit142d,dense_stream,,68,79,0,185570,0.0543,
+eqfinish142a,dense_stream,,155,0,0,126795,0.164,
+eqfinish142b,dense_stream,,249,0,1,793811,0.7975,
+eqfinish142b2,dense_stream,,1,0,0,511805,0.928,
+eqgate142c,dense_stream,,495,0,411,323617926,257.609,
+eqgate142d,dense_stream,,495,0,0,10490053,1.5669,
+onesolve142a,ahead_solve,2,224,0,96,2496096,0.07998,
+onesolve142a,ahead_solve,0,96,0,68,15556759,0.29358,
+onesolve142a,ahead_solve,1,68,0,0,28104148,0.66266,
+onesolve142b,ahead_solve,2,64,0,64,1664064,0.0396,
+onesolve142b,ahead_solve,0,64,0,64,11520064,0.18582,
+onesolve142b,ahead_solve,1,64,0,64,83200064,1.43823,
+onesolve142c,ahead_solve,2,96,0,24,624024,0.02048,
+onesolve142c,ahead_solve,0,24,0,16,3133900,0.04434,
+onesolve142c,ahead_solve,1,16,0,8,11408056,0.21975,
+onesolve142d,ahead_solve,2,32,0,32,832032,0.03788,
+onesolve142d,ahead_solve,0,32,0,26,5143650,0.17654,
+onesolve142d,ahead_solve,1,26,0,0,17830904,0.6562,
+onesolve142e,ahead_solve,2,32,0,32,832032,0.0334,
+onesolve142e,ahead_solve,0,32,0,32,5760032,0.16331,
+onesolve142e,ahead_solve,1,32,0,32,41600032,1.23766,
+oneside142a,lazy_jump,0,56,0,,11202610,0.26095,"[0.25592, 0.26591, 0.26095]"
+oneside142a,lazy_jump,1,56,0,,6691549,0.18858,"[0.1874, 0.18858, 0.19172]"
+oneside142c,lazy_jump,0,24,0,,0,0.00173,"[0.00181, 0.00173, 0.00142]"
+oneside142c,lazy_jump,1,24,0,,0,0.00155,"[0.00274, 0.00155, 0.00154]"
+oneside142b,lazy_jump,0,16,0,,105841833,1.88719,"[1.90201, 1.88719, 1.87606]"
+oneside142b,lazy_jump,1,16,0,,64655672,1.40703,"[1.3979, 1.42326, 1.40703]"
+skipfinish142c,ahead_solve,1,8,0,0,7614844,0.19217,
+skipfinish142b,ahead_solve,1,64,0,0,220650513,4.52737,
+skipfinish142e,ahead_solve,1,32,0,0,218614481,7.22106,
+relay142s,order_prior,,1416,536,,,,
+pairphase142sabcde,order_prior,,3244,257,,,,
+hpair142a,order_prior,,2641,4,,,,
+ahead142sabc,order_prior,,8332,0,,,,
+oneside142a,order_prior,,224,0,,,,
+oneside142c,order_prior,,96,24,,,,
+oneside142a,order_scan,12,4,0,,216448,0.00421,{}True
+oneside142c,order_scan,12,4,1,,275571,0.00324,{'halt': 1}True
+hpair142a,order_scan,12,170,48,,13076992,0.13867,"{'order': 44, 'halt': 4, 'halted': 1}True"
+ahead142sabc,order_scan,12,192,15,,10381786,0.13453,"{'order': 4, 'halt': 11, 'halted': 3}True"
+hpair142a,order_scan,11,2641,36,,117676631,0.50712,"{'halt': 8, 'halted': 2, 'order': 28}False"
+hpair142a,order_scan,12,2641,151,,153648028,0.64167,"{'order': 143, 'halt': 8, 'halted': 2}False"
+ahead142sabc,order_scan,12,8332,861,,539333659,1.78359,"{'order': 573, 'halt': 288, 'halted': 144, 'cycle': 20}False"
+hpair142a,order_scan,16,170,49,,46337944,0.25077,"{'order': 45, 'halt': 4, 'halted': 1}True"
+ahead142sabc,order_scan,16,192,15,,33254817,0.22682,"{'order': 4, 'halt': 11, 'halted': 3}True"
+,group_positive,,52080,,,,,与基准核对
+hpair142a,group_prefix,0,2641,,,153648028,0.353736,"[0.353736, 0.353445, 0.35814]"
+hpair142a,group_prefix,1,2641,,,75308231,0.205482,"[0.204493, 0.205482, 0.205697]"
+ahead142sabc,group_prefix,0,8332,,,539333659,1.242371,"[1.25669, 1.242371, 1.24081]"
+ahead142sabc,group_prefix,1,8332,,,136621601,0.404439,"[0.404439, 0.405364, 0.401253]"
+relay142s,group_prefix,0,1416,,,93045100,0.219974,"[0.219823, 0.219974, 0.221141]"
+relay142s,group_prefix,1,1416,,,40259895,0.106171,"[0.107296, 0.105649, 0.106171]"
+oneside142a,group_prefix,0,224,,,22363266,0.052843,"[0.052876, 0.052843, 0.052157]"
+oneside142a,group_prefix,1,224,,,11196055,0.028344,"[0.028591, 0.028344, 0.027786]"

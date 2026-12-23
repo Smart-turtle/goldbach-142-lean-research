@@ -1,0 +1,96 @@
+﻿批次,分类,阶段序号,参数组,匹配记录,触限,节点,墙钟秒,条件
+conekt1420,cone_run,0,173,0,15,93684787,4.90463,"flags=8, order=0"
+conekt1420,cone_run,1,15,0,2,33542723,3.12933,"flags=8, order=5"
+conekt1420,cone_run,2,2,0,0,9063816,2.95804,"flags=8, order=14"
+conekt1421,cone_run,0,160,0,0,67477274,3.88928,"flags=8, order=0"
+conekt1422,cone_run,0,35,0,35,70000035,4.71125,"flags=8, order=13"
+conekt1422,cone_run,1,35,0,17,251634740,14.82449,"flags=8, order=5"
+conekt1422,cone_run,2,17,0,15,267664527,25.42859,"flags=8, order=17"
+conekt1423,cone_run,0,15,0,10,62095539,1.9611,"flags=8, order=4"
+conekt1423,cone_run,1,10,0,0,100158016,3.47616,"flags=8, order=0"
+nclk142a,dense_stream,0,36,0,28,11209009,1.4394,
+nclk142b,dense_stream,0,176,0,135,187669731,19.5122,
+endset1420,dense_stream,0,12,0,12,11482030,1.6351,
+endset1421,dense_stream,0,6,0,6,5299968,1.5556,
+endset1422,dense_stream,0,4,0,4,5662068,0.9818,
+endnar142a,dense_stream,0,1104,2,0,35314,0.0749,
+endnar142b,dense_stream,0,744,0,0,790637,0.2209,
+endnar142c,dense_stream,0,768,73,0,794021,0.1447,
+endrt1420,dense_stream,0,366,0,108,105518509,23.6034,
+endrt1421,dense_stream,0,360,1,78,86020301,27.5665,
+endrt1422,dense_stream,0,240,172,76,65292114,9.9818,
+portx142g0,cone_run,0,985,0,9,1145118,0.07393,"flags=8, order=0"
+portx142g0,cone_run,1,9,0,0,1489393,0.08746,"flags=8, order=1"
+portx142g1,cone_run,0,1,0,0,0,0.00069,"flags=8, order=0"
+portx142g2,cone_run,0,758,0,68,5236068,0.21709,"flags=8, order=0"
+portx142g2,cone_run,1,68,0,52,39141070,1.73538,"flags=8, order=1"
+portx142g2,cone_run,2,52,0,35,195359972,6.56513,"flags=8, order=2"
+portx142g2b,cone_run,0,35,0,28,258600013,8.63301,"flags=8, order=17"
+portx142g2b,cone_run,1,28,0,3,234365006,5.58666,"flags=8, order=11"
+portx142g2c,cone_run,0,3,0,3,135000003,9.64126,"flags=8, order=9"
+portx142g2c,cone_run,1,3,0,0,57669891,2.84307,"flags=8, order=0"
+fendrt1422a,dense_stream,0,76,2123,22,72572812,24.4028,
+fendrt1421a,dense_stream,0,78,170,0,8519733,7.394,
+fendrt1420a,dense_stream,0,108,182,6,21328389,23.225,
+fcport1421,cone_run,0,656,0,76,1976076,0.11769,"flags=8, order=0"
+fcport1421,cone_run,1,76,0,76,16720076,0.79828,"flags=8, order=1"
+fcport1421,cone_run,2,76,0,76,79800076,3.37669,"flags=8, order=2"
+fcport1424,cone_run,0,4524,0,288,8774021,0.3492,"flags=8, order=0"
+fcport1424,cone_run,1,288,0,42,28897965,1.30615,"flags=8, order=1"
+fcport1424,cone_run,2,42,0,24,34244766,1.66824,"flags=8, order=2"
+fcport1425,cone_run,0,1,0,0,0,0.00083,"flags=8, order=0"
+fcport1426,cone_run,0,2132,0,207,5382207,0.25964,"flags=8, order=0"
+fcport1426,cone_run,1,207,0,196,44935058,2.08266,"flags=8, order=1"
+fcport1426,cone_run,2,196,0,188,200458441,9.83039,"flags=8, order=2"
+ring142a,ring_set,0,64,0,0,3561548,0.18532,
+ring142b,ring_set,0,96,0,0,13203360,0.59253,
+ring142c,ring_set,0,64,28,0,10027246,0.36041,
+ring142d,ring_set,0,256,0,0,131965249,8.52833,
+ring142e,ring_set,0,192,12164,8,264511150,14.20421,
+ring142f,ring_set,0,128,56,0,73547534,3.79926,
+rgwork142a,dense_stream,0,4800,96,0,547298,0.3532,
+rgwork142b,dense_stream,0,4800,564,0,4300580,1.6394,
+rgwork142c,dense_stream,0,4800,0,0,370947,0.3179,
+rgwork142d,dense_stream,0,1920,0,0,1602916,0.5603,
+rgwork142e,dense_stream,0,4800,600,0,5303122,1.1937,
+rgwork142f,dense_stream,0,4800,0,0,4726665,2.1346,
+rgwork142g,dense_stream,0,1920,615,0,3775919,1.6892,
+rgps1421,cone_run,0,9696,0,696,18096696,0.38592,"flags=8, order=0"
+rgps1421,cone_run,1,696,0,648,150941732,3.22951,"flags=8, order=1"
+rgps1421,cone_run,2,648,0,605,675296149,14.80363,"flags=8, order=2"
+rgps1423,cone_run,0,1768,0,140,3813624,0.08952,"flags=8, order=0"
+rgps1423,cone_run,1,140,0,128,30269650,0.61043,"flags=8, order=1"
+rgps1423,cone_run,2,128,0,126,134345121,2.97738,"flags=8, order=2"
+rgps1424,cone_run,0,6068,0,663,17238663,0.37379,"flags=8, order=0"
+rgps1424,cone_run,1,663,0,614,143253596,2.99722,"flags=8, order=1"
+rgps1424,cone_run,2,614,0,576,626090726,13.78835,"flags=8, order=2"
+rgps1425,cone_run,0,408,0,32,890492,0.03208,"flags=8, order=0"
+rgps1425,cone_run,1,32,0,30,7029595,0.18128,"flags=8, order=1"
+rgps1425,cone_run,2,30,0,30,31500030,0.80897,"flags=8, order=2"
+rgps1426,cone_run,0,2988,0,290,7540290,0.18854,"flags=8, order=0"
+rgps1426,cone_run,1,290,0,270,62499012,1.36589,"flags=8, order=1"
+rgps1426,cone_run,2,270,0,260,276677315,6.55449,"flags=8, order=2"
+fcport1424r,cone_run,0,24,0,0,2567594,0.12064,"flags=26, order=11"
+fcport1421r,cone_run,0,76,0,15,177065693,7.29869,"flags=26, order=11"
+fcport1421r,cone_run,1,15,0,12,213622001,20.101,"flags=26, order=17"
+fcport1426r,cone_run,0,188,0,18,176756690,9.24052,"flags=26, order=11"
+fcport1426r,cone_run,1,18,0,18,277200018,27.63017,"flags=26, order=17"
+rgps1425r,cone_run,0,30,0,0,4812710,0.21085,"flags=26, order=11"
+rgps1426r,cone_run,0,260,0,0,97551632,4.19329,"flags=26, order=11"
+rgps1421r,cone_run,0,605,0,54,796644843,42.0674,"flags=26, order=11"
+rgps1421r,cone_run,1,54,0,16,727689704,57.56605,"flags=26, order=17"
+rgps1424r,cone_run,0,576,0,20,356062919,9.49395,"flags=26, order=11"
+rgps1424r,cone_run,1,20,0,18,291523487,10.9247,"flags=26, order=17"
+rgps1423r,cone_run,0,126,0,0,20538415,0.46028,"flags=26, order=11"
+rfocus1420,dense_stream,0,1536,0,0,9860053,5.2462,
+rfocus1421,dense_stream,0,1632,0,0,275869,0.2485,
+rfocus1422,dense_stream,0,1632,0,0,186530,0.1655,
+rfocus1423,dense_stream,0,1536,0,0,124812,0.1735,
+rfocus1424,dense_stream,0,1632,0,0,6192494,3.5634,
+radapt1420,dense_stream,0,1536,0,36,16053613,7.9972,
+radapt1420a,dense_stream,0,36,0,0,5536635,2.6556,
+radapt1421,dense_stream,0,6912,0,0,191734,0.426,
+radapt1422,dense_stream,0,5184,0,0,728038,0.5081,
+radapt1423,dense_stream,0,5184,0,0,181752,0.3869,
+radapt1424,dense_stream,0,1440,0,114,29974408,13.3757,
+radapt1424a,dense_stream,0,114,0,20,85871184,61.4429,
