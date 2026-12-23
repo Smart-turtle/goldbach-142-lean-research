@@ -1,0 +1,12 @@
+name = "Goldbach142"
+defaultTargets = ["Cores142"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Cores142"
+srcDir = "stage"
+moreLeanArgs = ["--trust=0", "-DautoImplicit=false", "-DrelaxedAutoImplicit=false", "-DwarningAsError=true", "--tstack=131072", "-M9000"]

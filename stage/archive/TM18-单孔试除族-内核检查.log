@@ -1,0 +1,5 @@
+'SingleHole.installed' depends on axioms: [propext]
+'SingleHole.Core.solveBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleHole.Core.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleHole.Core.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleHole.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'SmallControllers.excluded1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallControllers.excluded3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallControllers.excluded4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallControllers.excluded5' depends on axioms: [propext, Classical.choice, Quot.sound]

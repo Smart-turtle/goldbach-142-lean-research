@@ -1,0 +1,3 @@
+'TwinTrial.Bridge.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinTrial.forcedDistinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinTrial.excludedE' depends on axioms: [propext, Classical.choice, Quot.sound]

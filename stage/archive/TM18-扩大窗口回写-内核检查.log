@@ -1,0 +1,5 @@
+'WideExamples.checked0' depends on axioms: [propext]
+'WideExamples.checked1' depends on axioms: [propext]
+'WideControl.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WideControl.Rules.package' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.compile' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'SmallTM.higher_or_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.large_or_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.finite_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.short_prefix' depends on axioms: [propext, Quot.sound]
+'SmallTM.no_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.forbidden_join' depends on axioms: [propext, Classical.choice, Quot.sound]

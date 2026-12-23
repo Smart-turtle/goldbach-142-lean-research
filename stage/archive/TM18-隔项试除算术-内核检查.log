@@ -1,0 +1,4 @@
+'StrideTwo.trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrideTwo.unique' does not depend on any axioms
+'StrideTwo.primeCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrideTwo.testMark' depends on axioms: [propext, Quot.sound]

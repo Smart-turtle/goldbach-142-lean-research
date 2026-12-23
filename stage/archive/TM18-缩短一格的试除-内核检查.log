@@ -1,0 +1,8 @@
+'ShortTM.fromTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTM.package' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTrial.installed' depends on axioms: [propext]
+'ShortTrial.Core.solveBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTrial.Core.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTrial.Core.execute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTrial.Core.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortTrial.Core.stop' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'TwinTrial.Core.shrink' depends on axioms: [propext, Quot.sound]
+'TwinTrial.Core.absorb' depends on axioms: [propext, Quot.sound]
+'TwinTrial.Core.latest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinTrial.Core.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinTrial.Core.reenter' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'CleanTM.fromTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CleanTM.package' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CleanTrial.Core.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CleanTrial.installed' depends on axioms: [propext]
+'CleanTrial.Core.solveBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CleanTrial.Core.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CleanTrial.Core.intactBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CleanTrial.Core.intact' depends on axioms: [propext, Classical.choice, Quot.sound]

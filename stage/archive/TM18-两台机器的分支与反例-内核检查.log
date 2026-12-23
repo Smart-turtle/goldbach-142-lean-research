@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SHA-256 cb55f9a67f6f54a3fe279018305b136cd8e5e596456f8128481ecdf3b6c8f156
+lean -j4 --trust=0 -M9000 --tstack=131072 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true TwoWitnesses142.lean
+exit code 0, 20.921 s
+'TwoWitnesses.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWitnesses.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWitnesses.noStartB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWitnesses.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWitnesses.noOtherA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWitnesses.separate' depends on axioms: [propext, Classical.choice, Quot.sound]

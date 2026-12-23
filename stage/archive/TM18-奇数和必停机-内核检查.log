@@ -1,0 +1,4 @@
+'SmallTM.odd_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.odd_no_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.odd_excludes_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.odd_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]

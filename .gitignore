@@ -1,0 +1,11 @@
+.lake/
+__pycache__/
+*.py[cod]
+*.olean
+*.ilean
+*.trace
+*.o
+*.exe
+*.so
+*.dll
+.DS_Store

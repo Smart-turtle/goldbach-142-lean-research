@@ -1,0 +1,17 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SHA-256 3cc26a6e94c3687a0ee368591167033f1431a160f9ad1aceb67e099f64160336
+lean -j4 --trust=0 -M9000 --tstack=131072 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true Family142.lean
+exit code 0, 57.275 s
+'TwoWitnesses.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWitnesses.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWitnesses.noStartB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWitnesses.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWitnesses.noOtherA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWitnesses.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.forcedLag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.verified' depends on axioms: [propext]
+'SmallTM.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.excludedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.noCompositeUpdate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoWitnesses.fullFamily' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'SmallTM.halt_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.no_parity_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.reduced_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.refined_halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.reduced_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.no_lower_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.no_merge_24_22' depends on axioms: [propext, Classical.choice, Quot.sound]

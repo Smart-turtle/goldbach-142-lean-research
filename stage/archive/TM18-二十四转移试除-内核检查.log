@@ -1,0 +1,5 @@
+'SmallTM.fromTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallTM.package' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinTrial.installed' depends on axioms: [propext]
+'TwinTrial.Core.solveBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinTrial.Core.two' depends on axioms: [propext, Classical.choice, Quot.sound]

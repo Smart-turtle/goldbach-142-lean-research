@@ -1,0 +1,8 @@
+'SmallMirror.fromTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallMirror.package' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorTrial.installed' depends on axioms: [propext]
+'MirrorTrial.Core.solveBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorTrial.Core.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorTrial.Core.wrap' depends on axioms: [propext, Quot.sound]
+'MirrorTrial.Core.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MirrorTrial.Core.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
