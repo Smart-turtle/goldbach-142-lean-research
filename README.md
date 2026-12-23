@@ -21,6 +21,14 @@
 
 ## 快速复核
 
+用一条命令复核原始文件的 SHA-256、两组证据、筛选结果和 150 个候选的来源。
+
+```sh
+python verify.py
+```
+
+已有 Lean 和 Mathlib 缓存时，执行 `python verify.py --lean` 还会重新编译主文件并检查 21 项公理报告。
+
 使用 Python 3.10 或更高版本即可重放有限证据，脚本只依赖标准库。请在仓库根目录执行。
 
 ```sh
@@ -40,10 +48,12 @@ lake env lean -j4 --trust=0 -M9000 --tstack=131072 -DautoImplicit=false -Drelaxe
 
 ## 接手研究
 
+[最后一批搜索的复现和接手指南](last_search/README.md)提供 5,808 张局部表、28 个测试窗口、四轮触限编号与可编译的单表搜索代码。[过程记录](research/README.md)保留各条尝试路线的研究笔记、实验表格和复核脚本。
+
 请先看 [22 条固定指令的位置与 19 种共同排除的出口](stage/README.md#进一步缩小可选出口)。`exits.csv` 中 0 表示这个判据没有排除该项。最后 150 项是在有限搜索中用完节点预算的局部表，含有待填指令。没有找到候选不能证明候选不存在。
 
 完整的 98 个阶段文件收录在 [stage/](stage/)，对应[文件校验清单](stage/SHA256SUMS.txt)和[历史证明索引](stage/archive/index.csv)。[交流记录](stage/exchange.json)是打包时的三条公开摘要。文档中的“未上传”指完整证明尚未提交官方判题。
 
 ## English summary
 
-This is a partial research record for task 142 on the Goldbach desk. The challenge asks for **one** 18-state binary Turing machine satisfying all specified behaviors. The two examples cover different requirements. The Lean file proves their properties and excludes a restricted family at a specified entry state. The original existence question remains open. Run the commands above at the repository root. A screening result of `unknown` requires further work.
+This is a partial research record for task 142 on the Goldbach desk. The challenge asks for **one** 18-state binary Turing machine satisfying all specified behaviors. The two examples cover different requirements. The Lean file proves their properties and excludes a restricted family at a specified entry state. The original existence question remains open. Run the commands above at the repository root. The [handoff guide](last_search/README.md) includes a bounded search and stable IDs for the 150 unfinished cases. A screening result of `unknown` requires further work.
